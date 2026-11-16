@@ -1,0 +1,12 @@
+{
+  "prior_store": "/Users/rovik/Documents/setl8-verif/data/verifier-correction-1",
+  "checked_at_ns": "1792959496773512000",
+  "prior_config_sha256": "02161d14b0de9aa9e605318bb179ffe08647a7ca09cc524e3a4f20369f8cb5dd",
+  "prior_raw_through": "16",
+  "prior_normalized_through": "16",
+  "provider_cooldowns": [],
+  "active_cooldowns": [],
+  "prior_writer_shared_lock_held_during_new_acquisition": true,
+  "decision": "new_version_store_permitted_no_active_provider_block",
+  "user_reported_network_change": "Cloudflare WARP enabled; no independent route/hosting attestation"
+}

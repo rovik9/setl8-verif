@@ -1,0 +1,252 @@
+{
+  "format": "setl8-verifier-actual-attempt-validation-v1",
+  "evidence_class": "actual_public_acquisition",
+  "runs": [
+    {
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435",
+      "state": "stopped",
+      "started_ns": "1792933643446104000",
+      "stopped_ns": "1792933678673668000",
+      "detail": "bounded completion",
+      "started_ist": "2026-10-25T18:37:23.446104+05:30",
+      "stopped_ist": "2026-10-25T18:37:58.673668+05:30"
+    },
+    {
+      "run_id": "1f6844e33003413181acf33f2944fe03",
+      "state": "stopped",
+      "started_ns": "1792933864567639000",
+      "stopped_ns": "1792933881715904000",
+      "detail": "bounded completion",
+      "started_ist": "2026-10-25T18:41:04.567639+05:30",
+      "stopped_ist": "2026-10-25T18:41:21.715904+05:30"
+    }
+  ],
+  "responses": [
+    {
+      "capture_seq": "3",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "6",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "8",
+      "provider": "gmx",
+      "route": "tickers",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "11",
+      "provider": "gmx",
+      "route": "tickers",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "13",
+      "provider": "hyperliquid",
+      "route": "xyz_contexts",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "16",
+      "provider": "hyperliquid",
+      "route": "xyz_contexts",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "18",
+      "provider": "kraken_context",
+      "route": "spot_ticker",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "21",
+      "provider": "kraken_context",
+      "route": "spot_ticker",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "23",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "26",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": null,
+      "error": "invalid_http_headers",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "cd195053dd2f4260b9e9bf8d55510435"
+    },
+    {
+      "capture_seq": "30",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": null,
+      "error": "curl_exit_28",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "1f6844e33003413181acf33f2944fe03"
+    },
+    {
+      "capture_seq": "33",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": null,
+      "error": "curl_exit_28",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "1f6844e33003413181acf33f2944fe03"
+    },
+    {
+      "capture_seq": "35",
+      "provider": "gmx",
+      "route": "tickers",
+      "status": null,
+      "error": "curl_exit_28",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "1f6844e33003413181acf33f2944fe03"
+    },
+    {
+      "capture_seq": "38",
+      "provider": "gmx",
+      "route": "tickers",
+      "status": null,
+      "error": "curl_exit_28",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "1f6844e33003413181acf33f2944fe03"
+    },
+    {
+      "capture_seq": "40",
+      "provider": "hyperliquid",
+      "route": "xyz_contexts",
+      "status": null,
+      "error": "curl_exit_28",
+      "stderr": "curl: (28) SSL connection timeout\n",
+      "body_bytes": "0",
+      "run_id": "1f6844e33003413181acf33f2944fe03"
+    }
+  ],
+  "response_count": 15,
+  "successful_http_responses": 0,
+  "normalized_price_count": 0,
+  "health": {
+    "format": "setl8-verifier-health-v1",
+    "storage_readable": true,
+    "raw_through": "42",
+    "normalized_through": "42",
+    "backlog": "0",
+    "recent_results_inspected": "42",
+    "diagnostics_truncated": false,
+    "recent_sample_count": "0",
+    "recent_issues": {
+      "session_end": 2,
+      "retry_gap": 8,
+      "acquisition_gap": 15,
+      "request_started": 15,
+      "session_start": 2
+    },
+    "runs": [
+      {
+        "run_id": "1f6844e33003413181acf33f2944fe03",
+        "state": "stopped",
+        "started_ns": "1792933864567639000",
+        "stopped_ns": "1792933881715904000",
+        "detail": "bounded completion"
+      },
+      {
+        "run_id": "cd195053dd2f4260b9e9bf8d55510435",
+        "state": "stopped",
+        "started_ns": "1792933643446104000",
+        "stopped_ns": "1792933678673668000",
+        "detail": "bounded completion"
+      }
+    ],
+    "run_state_is_last_durable_observation": true,
+    "market_coverage": "unknown",
+    "independent_equivalent_corroboration": "unavailable",
+    "production_host_independence": "unverified",
+    "trading_ready": false,
+    "account_verdict": "unavailable"
+  },
+  "reference_files_unchanged": {
+    "/Users/rovik/Documents/setl8-back/docs/SERVICE_CONTRACTS.md": true,
+    "/Users/rovik/Documents/setl8-back/docs/UPSTREAM.md": true,
+    "/Users/rovik/Documents/setl8-back/docs/MARKET_DATA.md": true,
+    "/Users/rovik/Documents/setl8-back/docs/RECORDED_MARKET_HISTORY.md": true,
+    "/Users/rovik/Documents/setl8-back/interfaces/runtime-pin.json": true,
+    "/Users/rovik/Documents/setl8-back/interfaces/sdk-pin.json": true,
+    "/Users/rovik/Documents/setl8-back/vendor/lev/config/launch.json": true,
+    "/Users/rovik/Documents/setl8-sdk/docs/STATUS.md": true,
+    "/Users/rovik/Documents/setl8-sdk/docs/COMPATIBILITY.md": true,
+    "/Users/rovik/Documents/setl8-sdk/compatibility/manifest.json": true
+  },
+  "archive_readbacks": [
+    {
+      "format": "setl8-verifier-evidence-prefix-v1",
+      "integrity": "verified",
+      "deterministic_replay": "matched",
+      "through": "27",
+      "manifest_sha256": "a035d65dfea582edb8c2be1e876510e54f1fe01a0f88fb3d57daa3e12e6d4299",
+      "evidence_class": "actual_public_acquisition",
+      "market_coverage": "unknown",
+      "account_verdict": "unavailable"
+    },
+    {
+      "format": "setl8-verifier-evidence-prefix-v1",
+      "integrity": "verified",
+      "deterministic_replay": "matched",
+      "through": "42",
+      "manifest_sha256": "cd9a7dc3a1ce2d8ea7b8bcdf1de4011344d02504ad3d63af820ab6c2f3e8a2ca",
+      "evidence_class": "actual_public_acquisition",
+      "market_coverage": "unknown",
+      "account_verdict": "unavailable"
+    }
+  ]
+}

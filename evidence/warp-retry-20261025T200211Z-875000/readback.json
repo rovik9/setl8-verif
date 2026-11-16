@@ -1,0 +1,10 @@
+{
+  "format": "setl8-verifier-evidence-prefix-v1",
+  "integrity": "verified",
+  "deterministic_replay": "matched",
+  "through": "16",
+  "manifest_sha256": "505c1b6fbed44c11749ee914c5043fc7c09b47fcf96404ba761baadeaf31fb48",
+  "evidence_class": "actual_public_acquisition",
+  "market_coverage": "unknown",
+  "account_verdict": "unavailable"
+}

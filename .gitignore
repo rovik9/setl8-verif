@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.partial-*/
+node_modules/
+target/
+dist/
+.env*
+!.env.example
+*.pem
+*-keypair.json
+id.json
+.DS_Store
+graphify-out/
+# terminal leftovers
+.warp-*

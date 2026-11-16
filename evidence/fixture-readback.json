@@ -1,0 +1,10 @@
+{
+  "format": "setl8-verifier-evidence-prefix-v1",
+  "integrity": "verified",
+  "deterministic_replay": "matched",
+  "through": "16",
+  "manifest_sha256": "608ae7aff48581db0a8e6661581a0d5f7bc03a7cc7b9782d4e37f6bd854c3a0b",
+  "evidence_class": "fixture",
+  "market_coverage": "unknown",
+  "account_verdict": "unavailable"
+}

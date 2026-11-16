@@ -1,0 +1,8 @@
+{
+  "format": "setl8-verifier-config-v1",
+  "data_dir": "/Users/rovik/Documents/setl8-verif/data/verifier-local",
+  "host_failure_domain": "local-laptop-unverified",
+  "network_provider": "local-network-unverified",
+  "providers": ["gmx", "hyperliquid", "kraken_context"],
+  "interval_ms": 5000
+}

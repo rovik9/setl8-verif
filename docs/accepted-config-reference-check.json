@@ -1,0 +1,20 @@
+[
+  {
+    "source": "/Users/rovik/Documents/setl8-lev-trading/handover/gmx-spec.md",
+    "accepted_revision": "2c70883ac805f02844530cab5989a98f769ef73e",
+    "accepted_sha256": "e5f93d1a39d5725af25601a766d3802726d9f29be49514868a6e54136afe9b66",
+    "current_bytes_match_accepted": true
+  },
+  {
+    "source": "/Users/rovik/Documents/setl8-lev-trading/handover/oracle-sources.md",
+    "accepted_revision": "2c70883ac805f02844530cab5989a98f769ef73e",
+    "accepted_sha256": "f61cb419dac88d84e92690aa9dce551a720d18c1525a40863a91887374ca2d2d",
+    "current_bytes_match_accepted": true
+  },
+  {
+    "source": "/Users/rovik/Documents/setl8-lev-trading/config/launch.json",
+    "accepted_revision": "2c70883ac805f02844530cab5989a98f769ef73e",
+    "accepted_sha256": "a498c609e06a9980ef890f9e1cb1a0ad73c7974e8fe63f08bfe51e9cd15a3b1e",
+    "current_bytes_match_accepted": true
+  }
+]

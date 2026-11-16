@@ -1,0 +1,33 @@
+{
+  "format": "setl8-verifier-integration-final-audit-v1",
+  "tests_run": 74,
+  "test_errors": 0,
+  "test_failures": 0,
+  "stdlib_only_runtime": true,
+  "protected_files": 272,
+  "protected_mismatches": [],
+  "source_files": 31,
+  "working_and_frozen_source_mismatches": [],
+  "source_manifest_sha256": "a1760876d6a4533639eccac7a098c498663a2caff164b4aaf08e61531df5fc4a",
+  "schema_sha256": "de56011ddeefbe3ee440da46c36abe4a8e6c1797545b5a09cda2fb5b8daf376d",
+  "actual_manifest_sha256": "819ddac2aaf38448384886edf0578d09cffe5ac7dad934085b74f8f04ea84b04",
+  "synthetic_fixture_manifest_sha256": "5f0d68b4fba5a272a31f5d33f763d1aeaa3f3c00da7b2e99da841205c5180b66",
+  "prior_matching_source_replays": 7,
+  "actual_derived_observations": "21",
+  "actual_derived_states": {
+    "stale": "21"
+  },
+  "new_public_acquisition": false,
+  "active_verifier_recorder_processes": [],
+  "scratch_files_remaining": {
+    "data/observation-scratch": 0,
+    "data/integration-test-scratch": 0,
+    "data/integration-replay-scratch": 0
+  },
+  "graphify": {
+    "mode": "AST-only",
+    "semantic_API_tokens": 0,
+    "nodes": 774,
+    "edges": 1198
+  }
+}

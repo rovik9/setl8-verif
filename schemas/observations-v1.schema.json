@@ -1,0 +1,1085 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:setl8:verifier:observations:v1",
+  "title": "Setl8 independent recorder observation and health export v1",
+  "description": "Offline view of a separately anchored, deterministically verified fixed prefix. No live admission or account authority.",
+  "type": "object",
+  "required": [
+    "format",
+    "scope",
+    "units",
+    "cutoff",
+    "evaluation",
+    "health",
+    "page",
+    "bounds"
+  ],
+  "properties": {
+    "format": {
+      "const": "setl8-verifier-observations-v1"
+    },
+    "scope": {
+      "$ref": "#/$defs/scope"
+    },
+    "units": {
+      "$ref": "#/$defs/units"
+    },
+    "cutoff": {
+      "$ref": "#/$defs/cutoff"
+    },
+    "evaluation": {
+      "$ref": "#/$defs/evaluation"
+    },
+    "health": {
+      "$ref": "#/$defs/health"
+    },
+    "page": {
+      "$ref": "#/$defs/page"
+    },
+    "bounds": {
+      "$ref": "#/$defs/bounds"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "capture": {
+      "type": "object",
+      "required": [
+        "seq",
+        "request_key",
+        "body_sha256",
+        "headers_sha256",
+        "chain_sha256",
+        "normalization_sha256",
+        "record_sha256"
+      ],
+      "properties": {
+        "seq": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "request_key": {
+          "type": "string"
+        },
+        "body_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "headers_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "chain_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "normalization_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "record_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata_ref": {
+      "type": "object",
+      "required": [
+        "capture_seq",
+        "body_sha256",
+        "chain_sha256"
+      ],
+      "properties": {
+        "capture_seq": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "body_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "chain_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sample": {
+      "type": "object",
+      "required": [
+        "market_id",
+        "symbol",
+        "feed_id",
+        "launch_source",
+        "provider",
+        "instrument",
+        "price_meaning",
+        "price_e18",
+        "currency",
+        "provider_time_ns",
+        "source_ns",
+        "recv_ns",
+        "timestamp_basis",
+        "metadata_ref",
+        "independent_equivalent_corroboration",
+        "recording_only",
+        "duplicate_of_capture_seq"
+      ],
+      "properties": {
+        "market_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "feed_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "launch_source": {
+          "enum": [
+            "2",
+            "4"
+          ]
+        },
+        "provider": {
+          "enum": [
+            "gmx",
+            "hyperliquid",
+            "kraken_context"
+          ]
+        },
+        "instrument": {
+          "type": "string"
+        },
+        "price_meaning": {
+          "type": "string"
+        },
+        "price_e18": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]{0,38}$"
+        },
+        "currency": {
+          "const": "USD"
+        },
+        "provider_time_ns": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]{0,18})$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "recv_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "timestamp_basis": {
+          "enum": [
+            "provider_updatedAt_ms",
+            "local_receive_provider_time_absent"
+          ]
+        },
+        "metadata_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/metadata_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "independent_equivalent_corroboration": {
+          "const": "unavailable"
+        },
+        "recording_only": {
+          "const": true
+        },
+        "duplicate_of_capture_seq": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "maxLength": 39
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "age": {
+      "type": "object",
+      "required": [
+        "state",
+        "age_ns"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "recent",
+            "stale",
+            "future",
+            "unavailable"
+          ]
+        },
+        "age_ns": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]{0,18})$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "observation": {
+      "type": "object",
+      "required": [
+        "sample",
+        "capture",
+        "state",
+        "receive_age",
+        "provider_age"
+      ],
+      "properties": {
+        "sample": {
+          "$ref": "#/$defs/sample"
+        },
+        "capture": {
+          "$ref": "#/$defs/capture"
+        },
+        "state": {
+          "enum": [
+            "recent_observation",
+            "stale",
+            "incomplete",
+            "unavailable"
+          ]
+        },
+        "receive_age": {
+          "$ref": "#/$defs/age"
+        },
+        "provider_age": {
+          "$ref": "#/$defs/age"
+        }
+      },
+      "additionalProperties": false
+    },
+    "receipt": {
+      "type": "object",
+      "required": [
+        "recv_ns",
+        "capture"
+      ],
+      "properties": {
+        "recv_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "capture": {
+          "$ref": "#/$defs/capture"
+        }
+      },
+      "additionalProperties": false
+    },
+    "response": {
+      "type": "object",
+      "required": [
+        "recv_ns",
+        "capture",
+        "route",
+        "http_status",
+        "error"
+      ],
+      "properties": {
+        "recv_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "capture": {
+          "$ref": "#/$defs/capture"
+        },
+        "route": {
+          "type": "string"
+        },
+        "http_status": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 599
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "cooldown_decision": {
+      "type": "object",
+      "required": [
+        "policy",
+        "scope",
+        "provider",
+        "observed_ns",
+        "until_ns",
+        "state",
+        "reason",
+        "headers_sha256"
+      ],
+      "properties": {
+        "policy": {
+          "const": "provider-retry-after-v1"
+        },
+        "scope": {
+          "const": "provider"
+        },
+        "provider": {
+          "enum": [
+            "gmx",
+            "hyperliquid",
+            "kraken_context"
+          ]
+        },
+        "observed_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "until_ns": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]{0,18})$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "enum": [
+            "deferred",
+            "blocked_manual_review"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "headers_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": true
+    },
+    "cooldown": {
+      "type": "object",
+      "required": [
+        "state",
+        "decision",
+        "capture"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "none_recorded",
+            "deferred",
+            "blocked_manual_review",
+            "clock_regressed",
+            "elapsed_by_wall_clock"
+          ]
+        },
+        "decision": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/cooldown_decision"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capture": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/capture"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "provider": {
+      "type": "object",
+      "required": [
+        "provider",
+        "last_http_success",
+        "last_launch_price_success",
+        "last_response",
+        "cooldown"
+      ],
+      "properties": {
+        "provider": {
+          "enum": [
+            "gmx",
+            "hyperliquid",
+            "kraken_context"
+          ]
+        },
+        "last_http_success": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/receipt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_launch_price_success": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/receipt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_response": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/response"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cooldown": {
+          "$ref": "#/$defs/cooldown"
+        }
+      },
+      "additionalProperties": false
+    },
+    "market": {
+      "type": "object",
+      "required": [
+        "market_id",
+        "symbol",
+        "feed_id",
+        "launch_source",
+        "provider",
+        "state",
+        "reasons",
+        "last_observation"
+      ],
+      "properties": {
+        "market_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "feed_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "launch_source": {
+          "enum": [
+            "2",
+            "4"
+          ]
+        },
+        "provider": {
+          "enum": [
+            "gmx",
+            "hyperliquid"
+          ]
+        },
+        "state": {
+          "enum": [
+            "recent_observation",
+            "stale",
+            "incomplete",
+            "unavailable"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4
+        },
+        "last_observation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/observation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "issue": {
+      "type": "object",
+      "required": [
+        "code",
+        "detail",
+        "market_id"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "detail": {
+          "type": "string"
+        },
+        "market_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "maxLength": 39
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "required": [
+        "capture",
+        "kind",
+        "recv_ns",
+        "provider",
+        "route",
+        "http_status",
+        "error",
+        "cooldown_decision",
+        "issues",
+        "observations"
+      ],
+      "properties": {
+        "capture": {
+          "$ref": "#/$defs/capture"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "recv_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "provider": {
+          "anyOf": [
+            {
+              "enum": [
+                "gmx",
+                "hyperliquid",
+                "kraken_context"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "route": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "http_status": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 599
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cooldown_decision": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/cooldown_decision"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          },
+          "maxItems": 256
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/observation"
+          },
+          "maxItems": 21
+        }
+      },
+      "additionalProperties": false
+    },
+    "session": {
+      "type": "object",
+      "required": [
+        "kind",
+        "recv_ns",
+        "capture"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "session_start",
+            "session_end",
+            "unclean_restart"
+          ]
+        },
+        "recv_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "capture": {
+          "$ref": "#/$defs/capture"
+        }
+      },
+      "additionalProperties": false
+    },
+    "health": {
+      "type": "object",
+      "required": [
+        "state",
+        "markets",
+        "market_state_counts",
+        "launch_markets_observed",
+        "launch_markets_expected",
+        "providers",
+        "retained_gap_record_count",
+        "acquisition_error_count",
+        "unfinished_request_count",
+        "unfinished_requests",
+        "issue_counts",
+        "capture_kind_counts",
+        "diagnostics_complete_through_cutoff",
+        "last_session_marker",
+        "current_process_liveness",
+        "continuous_coverage",
+        "between_poll_and_after_cutoff_coverage"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "recent_observations",
+            "stale",
+            "incomplete",
+            "unavailable"
+          ]
+        },
+        "markets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/market"
+          },
+          "maxItems": 21
+        },
+        "market_state_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 39
+          }
+        },
+        "launch_markets_observed": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "launch_markets_expected": {
+          "const": "21"
+        },
+        "providers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/provider"
+          },
+          "maxItems": 3
+        },
+        "retained_gap_record_count": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "acquisition_error_count": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "unfinished_request_count": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "unfinished_requests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/capture"
+          },
+          "maxItems": 256
+        },
+        "issue_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 39
+          }
+        },
+        "capture_kind_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$",
+            "maxLength": 39
+          }
+        },
+        "diagnostics_complete_through_cutoff": {
+          "const": true
+        },
+        "last_session_marker": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/session"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_process_liveness": {
+          "const": "unavailable"
+        },
+        "continuous_coverage": {
+          "const": "unknown"
+        },
+        "between_poll_and_after_cutoff_coverage": {
+          "const": "unknown"
+        }
+      },
+      "additionalProperties": false
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "input_mode",
+        "new_public_acquisition",
+        "recording_only",
+        "valid_oracle_claim",
+        "live_admission_claim",
+        "account_verdict",
+        "chain_finality",
+        "independent_equivalent_corroboration",
+        "production_host_independence"
+      ],
+      "properties": {
+        "input_mode": {
+          "const": "anchored_archive"
+        },
+        "new_public_acquisition": {
+          "const": false
+        },
+        "recording_only": {
+          "const": true
+        },
+        "valid_oracle_claim": {
+          "const": false
+        },
+        "live_admission_claim": {
+          "const": false
+        },
+        "account_verdict": {
+          "const": "unavailable"
+        },
+        "chain_finality": {
+          "const": "unverified"
+        },
+        "independent_equivalent_corroboration": {
+          "const": "unavailable"
+        },
+        "production_host_independence": {
+          "const": "unverified"
+        }
+      },
+      "additionalProperties": false
+    },
+    "units": {
+      "type": "object",
+      "required": [
+        "price_e18",
+        "timestamps",
+        "source_ns"
+      ],
+      "properties": {
+        "price_e18": {
+          "type": "string"
+        },
+        "timestamps": {
+          "type": "string"
+        },
+        "source_ns": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cutoff": {
+      "type": "object",
+      "required": [
+        "through",
+        "config_sha256",
+        "config_file_sha256",
+        "captures_sha256",
+        "chain_tip_sha256",
+        "normalizer_id",
+        "evidence_class",
+        "manifest_sha256",
+        "integrity",
+        "deterministic_replay",
+        "anchor_trust"
+      ],
+      "properties": {
+        "through": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "config_file_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "captures_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "chain_tip_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "normalizer_id": {
+          "type": "string"
+        },
+        "evidence_class": {
+          "enum": [
+            "actual_public_acquisition",
+            "fixture"
+          ]
+        },
+        "manifest_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "integrity": {
+          "const": "verified"
+        },
+        "deterministic_replay": {
+          "const": "matched"
+        },
+        "anchor_trust": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evaluation": {
+      "type": "object",
+      "required": [
+        "as_of_ns",
+        "max_age_ms",
+        "basis",
+        "cooldown_basis"
+      ],
+      "properties": {
+        "as_of_ns": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,18})$"
+        },
+        "max_age_ms": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "basis": {
+          "type": "string"
+        },
+        "cooldown_basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "page": {
+      "type": "object",
+      "required": [
+        "after_seq",
+        "through_seq",
+        "capture_limit",
+        "items",
+        "has_more",
+        "next_cursor"
+      ],
+      "properties": {
+        "after_seq": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "through_seq": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "capture_limit": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          },
+          "maxItems": 20
+        },
+        "has_more": {
+          "type": "boolean"
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 1024,
+              "pattern": "^[A-Za-z0-9_-]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "bounds": {
+      "type": "object",
+      "required": [
+        "input_bytes",
+        "max_input_bytes",
+        "max_records",
+        "max_output_bytes",
+        "verification_timeout_seconds"
+      ],
+      "properties": {
+        "input_bytes": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "max_input_bytes": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "max_records": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "max_output_bytes": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        },
+        "verification_timeout_seconds": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 39
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

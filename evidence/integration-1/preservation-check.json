@@ -1,0 +1,129 @@
+{
+  "format": "setl8-verifier-integration-preservation-v1",
+  "prior_files_fingerprinted": 273,
+  "protected_prior_files_checked": 272,
+  "protected_mismatches": [],
+  "changed_prior_sources": [
+    "verifier/__main__.py"
+  ],
+  "matching_pre_interface_source_files": 23,
+  "pre_interface_source_manifest_sha256": "14913d0aea969a610a2f4f9a3e893353cb647e9008f9e37605e274fd7eb43933",
+  "protected_data_files": [
+    "data/correction-1-cooldown-fixture/verifier.sqlite3",
+    "data/correction-1-cooldown-fixture/verifier.sqlite3-shm",
+    "data/correction-1-cooldown-fixture/verifier.sqlite3-wal",
+    "data/correction-1-cooldown-fixture/writer.lock",
+    "data/verifier-correction-1/verifier.sqlite3",
+    "data/verifier-correction-1/verifier.sqlite3-shm",
+    "data/verifier-correction-1/verifier.sqlite3-wal",
+    "data/verifier-correction-1/writer.lock",
+    "data/verifier-local/verifier.sqlite3",
+    "data/verifier-local/verifier.sqlite3-shm",
+    "data/verifier-local/verifier.sqlite3-wal",
+    "data/verifier-local/writer.lock",
+    "data/verifier-normalizer-v2/verifier.sqlite3",
+    "data/verifier-normalizer-v2/verifier.sqlite3-shm",
+    "data/verifier-normalizer-v2/verifier.sqlite3-wal",
+    "data/verifier-normalizer-v2/writer.lock"
+  ],
+  "matching_source_archive_readbacks": [
+    {
+      "archive": "public-attempt-1",
+      "matching_source": "pre-gmx-normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "27",
+        "manifest_sha256": "a035d65dfea582edb8c2be1e876510e54f1fe01a0f88fb3d57daa3e12e6d4299",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "public-final",
+      "matching_source": "pre-gmx-normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "42",
+        "manifest_sha256": "cd9a7dc3a1ce2d8ea7b8bcdf1de4011344d02504ad3d63af820ab6c2f3e8a2ca",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "fixture-prefix",
+      "matching_source": "pre-gmx-normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "16",
+        "manifest_sha256": "608ae7aff48581db0a8e6661581a0d5f7bc03a7cc7b9782d4e37f6bd854c3a0b",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "correction-1/public-attempt",
+      "matching_source": "pre-gmx-normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "8",
+        "manifest_sha256": "0a022f4faeb0453e344bdd5e485d9d15f02d1c875c6febb4a8d19926f13a4535",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "correction-1/cooldown-fixture",
+      "matching_source": "pre-gmx-normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "18",
+        "manifest_sha256": "19bd4306338bba3156444e754e19dd6c1f1b7c9fac349785ccf782d5cd979a53",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "warp-retry-20261025T200211Z-875000/prefix",
+      "matching_source": "pre-gmx-normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "16",
+        "manifest_sha256": "505c1b6fbed44c11749ee914c5043fc7c09b47fcf96404ba761baadeaf31fb48",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "correction-2/actual-prefix",
+      "matching_source": "normalizer-v2",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "8",
+        "manifest_sha256": "819ddac2aaf38448384886edf0578d09cffe5ac7dad934085b74f8f04ea84b04",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    }
+  ]
+}

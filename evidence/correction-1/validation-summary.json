@@ -1,0 +1,46 @@
+{
+  "format": "setl8-verifier-correction-summary-v1",
+  "status": "cooldown_corrected; actual_launch_acquisition_acceptance_open",
+  "tests": {
+    "tests_run": 52,
+    "failures": 0,
+    "errors": 0,
+    "stdlib_only_runtime": true
+  },
+  "protected_original_files_unchanged": 41,
+  "original_source_snapshot_files_verified": 17,
+  "new_actual": {
+    "raw_records": "8",
+    "successful_responses": 0,
+    "prices": 0,
+    "readback": {
+      "format": "setl8-verifier-evidence-prefix-v1",
+      "integrity": "verified",
+      "deterministic_replay": "matched",
+      "through": "8",
+      "manifest_sha256": "0a022f4faeb0453e344bdd5e485d9d15f02d1c875c6febb4a8d19926f13a4535",
+      "evidence_class": "actual_public_acquisition",
+      "market_coverage": "unknown",
+      "account_verdict": "unavailable"
+    }
+  },
+  "new_cooldown_fixture": {
+    "format": "setl8-verifier-evidence-prefix-v1",
+    "integrity": "verified",
+    "deterministic_replay": "matched",
+    "through": "18",
+    "manifest_sha256": "19bd4306338bba3156444e754e19dd6c1f1b7c9fac349785ccf782d5cd979a53",
+    "evidence_class": "fixture",
+    "market_coverage": "unknown",
+    "account_verdict": "unavailable"
+  },
+  "source_snapshot": {
+    "snapshot": "/Users/rovik/Documents/setl8-verif/releases/correction-1",
+    "source_files": 28,
+    "manifest_sha256": "be57326ca490963d21cb6da5f5d1bd6358aadffacd863120f52f371b74217ca8"
+  },
+  "active_temporary_recorders": [],
+  "required_dependency": "approved functioning TLS egress to arbitrum-api.gmxinfra.io:443 and api.hyperliquid.xyz:443; network-owner visibility or an explicitly supplied approved route",
+  "independent_equivalent_corroboration": "unverified/unavailable",
+  "separate_production_hosting": "unverified"
+}

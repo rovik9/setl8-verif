@@ -1,0 +1,8 @@
+{
+  "command": "/usr/sbin/scutil --proxy",
+  "returncode": 0,
+  "dictionary_visible": true,
+  "nonempty_stdout": true,
+  "stderr": "",
+  "scope": "available execution environment; does not attest all host-level routing"
+}

@@ -1,0 +1,14 @@
+{
+  "format": "setl8-verifier-config-v2",
+  "data_dir": "/Users/rovik/Documents/setl8-verif/data/verifier-normalizer-v2",
+  "normalizer_version": "setl8-verifier-normalizer-v2",
+  "host_failure_domain": "local-laptop-unverified",
+  "network_provider": "user-reported-cloudflare-warp-host-route-unverified",
+  "network_route": "direct",
+  "curl_executable": "/usr/bin/curl",
+  "providers": ["gmx", "hyperliquid"],
+  "request_timeout_ms": 20000,
+  "connect_timeout_ms": 15000,
+  "max_attempts": 1,
+  "interval_ms": 5000
+}

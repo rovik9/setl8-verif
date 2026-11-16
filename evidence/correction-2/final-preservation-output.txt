@@ -1,0 +1,106 @@
+{
+  "format": "setl8-verifier-normalizer-v2-preservation-v1",
+  "protected_prior_files_checked": 112,
+  "changed_implementation_sources": [
+    "tools/check.py",
+    "verifier/__main__.py",
+    "verifier/archive.py",
+    "verifier/config.py",
+    "verifier/normalize.py"
+  ],
+  "pre_parser_source_files_checked": 35,
+  "pre_parser_source_manifest_sha256": "3d0fe837e047d77edf263a0269d5625cd375d31ec86857c7e815ffa62a7cfa38",
+  "previous_releases": [
+    {
+      "release": "milestone-1-original",
+      "files_checked": 17,
+      "mismatches": []
+    },
+    {
+      "release": "correction-1",
+      "files_checked": 28,
+      "mismatches": []
+    }
+  ],
+  "mismatches": [],
+  "prior_archive_readbacks_with_matching_v1_source": [
+    {
+      "archive": "/Users/rovik/Documents/setl8-verif/evidence/public-attempt-1",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "27",
+        "manifest_sha256": "a035d65dfea582edb8c2be1e876510e54f1fe01a0f88fb3d57daa3e12e6d4299",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "/Users/rovik/Documents/setl8-verif/evidence/public-final",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "42",
+        "manifest_sha256": "cd9a7dc3a1ce2d8ea7b8bcdf1de4011344d02504ad3d63af820ab6c2f3e8a2ca",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "/Users/rovik/Documents/setl8-verif/evidence/fixture-prefix",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "16",
+        "manifest_sha256": "608ae7aff48581db0a8e6661581a0d5f7bc03a7cc7b9782d4e37f6bd854c3a0b",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "/Users/rovik/Documents/setl8-verif/evidence/correction-1/public-attempt",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "8",
+        "manifest_sha256": "0a022f4faeb0453e344bdd5e485d9d15f02d1c875c6febb4a8d19926f13a4535",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "/Users/rovik/Documents/setl8-verif/evidence/correction-1/cooldown-fixture",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "18",
+        "manifest_sha256": "19bd4306338bba3156444e754e19dd6c1f1b7c9fac349785ccf782d5cd979a53",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "archive": "/Users/rovik/Documents/setl8-verif/evidence/warp-retry-20261025T200211Z-875000/prefix",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "16",
+        "manifest_sha256": "505c1b6fbed44c11749ee914c5043fc7c09b47fcf96404ba761baadeaf31fb48",
+        "evidence_class": "actual_public_acquisition",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    }
+  ]
+}

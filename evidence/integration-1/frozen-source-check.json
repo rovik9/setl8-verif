@@ -1,0 +1,8 @@
+{
+  "source_files": 31,
+  "source_manifest_sha256": "a1760876d6a4533639eccac7a098c498663a2caff164b4aaf08e61531df5fc4a",
+  "frozen_source_observations": "matched_working_source_and_retained_page",
+  "normalizer_id": "setl8-verifier-normalizer-v2:4b4ff3f8500176ecf4592bfdec97e75e64f8c6bfddc0a456ec52a10c22023b1f",
+  "manifest_sha256": "819ddac2aaf38448384886edf0578d09cffe5ac7dad934085b74f8f04ea84b04",
+  "schema_sha256": "de56011ddeefbe3ee440da46c36abe4a8e6c1797545b5a09cda2fb5b8daf376d"
+}

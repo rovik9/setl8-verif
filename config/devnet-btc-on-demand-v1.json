@@ -1,0 +1,16 @@
+{
+  "format": "setl8-verifier-config-v2",
+  "data_dir": "/Users/rovik/Documents/setl8-verif/data/devnet-btc-on-demand-v1",
+  "normalizer_version": "setl8-verifier-normalizer-v2",
+  "evidence_class": "actual_public_acquisition",
+  "host_failure_domain": "local-laptop-unverified",
+  "network_provider": "host-route-unverified-at-start",
+  "network_route": "direct",
+  "curl_executable": "/usr/bin/curl",
+  "providers": ["gmx"],
+  "request_timeout_ms": 5000,
+  "connect_timeout_ms": 3000,
+  "max_attempts": 1,
+  "interval_ms": 5000,
+  "max_captures": 32
+}

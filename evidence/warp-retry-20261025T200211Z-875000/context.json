@@ -1,0 +1,9 @@
+{
+  "user_report": "College Wi-Fi appeared to block access; user enabled Cloudflare WARP and requested retry. WARP route is user-reported, not independently attested.",
+  "configuration": "/Users/rovik/Documents/setl8-verif/config/correction-1.json",
+  "configuration_sha256": "17b4f52c166a6b6abcef2f77fa317c844496a3435a9563ea8683b66189c217ab",
+  "existing_store_reused": true,
+  "prior_raw_through": "8",
+  "tls_verification": "unchanged; curl default CA and exact hostname checks",
+  "note": "Existing immutable network_provider label describes the earlier setup; no configuration/cooldown history is rewritten."
+}

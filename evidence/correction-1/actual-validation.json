@@ -1,0 +1,177 @@
+{
+  "format": "setl8-verifier-correction-actual-validation-v1",
+  "evidence_class": "actual_public_acquisition",
+  "runs": [
+    {
+      "run_id": "b4645026a6644d1c954740d7c47c44eb",
+      "state": "stopped",
+      "started_ns": "1792957034086238000",
+      "stopped_ns": "1792957079155399000",
+      "detail": "bounded completion",
+      "started_ist": "2026-10-26T01:07:14.086238+05:30",
+      "stopped_ist": "2026-10-26T01:07:59.155399+05:30"
+    }
+  ],
+  "responses": [
+    {
+      "seq": "3",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_bytes": "0",
+      "metadata": {
+        "attempt": "0",
+        "body_complete": false,
+        "content_encoding": "identity",
+        "cooldown_decision": null,
+        "curl_executable": "/usr/bin/curl",
+        "elapsed_monotonic_ns": "15016771750",
+        "endpoint": "https://arbitrum-api.gmxinfra.io/tokens",
+        "error": "curl_exit_28",
+        "first_byte_ns": null,
+        "kind": "response",
+        "method": "GET",
+        "network_route": "direct",
+        "operation_id": "9f4e66cb26e04da9af0338bfd26d056b",
+        "provider": "gmx",
+        "recv_ns": "1792957049103802000",
+        "request_body_base64": "",
+        "request_headers": {
+          "Accept": "application/json",
+          "Accept-Encoding": "identity",
+          "User-Agent": "setl8-verifier/0.1.0"
+        },
+        "request_id": "5453ca5bdc0b4a0abcbcdef0fdd19007",
+        "retry_after": null,
+        "route": "tokens",
+        "run_id": "b4645026a6644d1c954740d7c47c44eb",
+        "start_ns": "1792957034087014000",
+        "status": null,
+        "stderr": "curl: (28) SSL connection timeout\n",
+        "tls_verified_by": "curl_default_trust",
+        "transport": "https_http1_entity_bytes",
+        "transport_implementation": "curl-separate-pipes-v1"
+      }
+    },
+    {
+      "seq": "5",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_bytes": "0",
+      "metadata": {
+        "attempt": "0",
+        "body_complete": false,
+        "content_encoding": "identity",
+        "cooldown_decision": null,
+        "curl_executable": "/usr/bin/curl",
+        "elapsed_monotonic_ns": "15025309917",
+        "endpoint": "https://arbitrum-api.gmxinfra.io/prices/tickers",
+        "error": "curl_exit_28",
+        "first_byte_ns": null,
+        "kind": "response",
+        "method": "GET",
+        "network_route": "direct",
+        "operation_id": "f4f5cc52d1bb4e1ab2170c37dfa472b4",
+        "provider": "gmx",
+        "recv_ns": "1792957064133124000",
+        "request_body_base64": "",
+        "request_headers": {
+          "Accept": "application/json",
+          "Accept-Encoding": "identity",
+          "User-Agent": "setl8-verifier/0.1.0"
+        },
+        "request_id": "8ef0ba3963514cc18dbc29d8d8d42e20",
+        "retry_after": null,
+        "route": "tickers",
+        "run_id": "b4645026a6644d1c954740d7c47c44eb",
+        "start_ns": "1792957049107797000",
+        "status": null,
+        "stderr": "curl: (28) SSL connection timeout\n",
+        "tls_verified_by": "curl_default_trust",
+        "transport": "https_http1_entity_bytes",
+        "transport_implementation": "curl-separate-pipes-v1"
+      }
+    },
+    {
+      "seq": "7",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_bytes": "0",
+      "metadata": {
+        "attempt": "0",
+        "body_complete": false,
+        "content_encoding": "identity",
+        "cooldown_decision": null,
+        "curl_executable": "/usr/bin/curl",
+        "elapsed_monotonic_ns": "15015699583",
+        "endpoint": "https://api.hyperliquid.xyz/info",
+        "error": "curl_exit_28",
+        "first_byte_ns": null,
+        "kind": "response",
+        "method": "POST",
+        "network_route": "direct",
+        "operation_id": "b6f28e0fa0d94de982114f0a7db29012",
+        "provider": "hyperliquid",
+        "recv_ns": "1792957079150831000",
+        "request_body_base64": "eyJkZXgiOiJ4eXoiLCJ0eXBlIjoibWV0YUFuZEFzc2V0Q3R4cyJ9",
+        "request_headers": {
+          "Accept": "application/json",
+          "Accept-Encoding": "identity",
+          "Content-Type": "application/json",
+          "User-Agent": "setl8-verifier/0.1.0"
+        },
+        "request_id": "295f648c3a1340bf92e886c993baa0f5",
+        "retry_after": null,
+        "route": "xyz_contexts",
+        "run_id": "b4645026a6644d1c954740d7c47c44eb",
+        "start_ns": "1792957064135115000",
+        "status": null,
+        "stderr": "curl: (28) SSL connection timeout\n",
+        "tls_verified_by": "curl_default_trust",
+        "transport": "https_http1_entity_bytes",
+        "transport_implementation": "curl-separate-pipes-v1"
+      }
+    }
+  ],
+  "successful_responses": 0,
+  "normalized_prices": 0,
+  "health": {
+    "format": "setl8-verifier-health-v1",
+    "storage_readable": true,
+    "raw_through": "8",
+    "normalized_through": "8",
+    "backlog": "0",
+    "recent_results_inspected": "8",
+    "diagnostics_truncated": false,
+    "recent_sample_count": "0",
+    "recent_issues": {
+      "session_end": 1,
+      "acquisition_gap": 3,
+      "request_started": 3,
+      "session_start": 1
+    },
+    "runs": [
+      {
+        "run_id": "b4645026a6644d1c954740d7c47c44eb",
+        "state": "stopped",
+        "started_ns": "1792957034086238000",
+        "stopped_ns": "1792957079155399000",
+        "detail": "bounded completion"
+      }
+    ],
+    "provider_cooldowns": [],
+    "run_state_is_last_durable_observation": true,
+    "market_coverage": "unknown",
+    "independent_equivalent_corroboration": "unavailable",
+    "production_host_independence": "unverified",
+    "trading_ready": false,
+    "account_verdict": "unavailable"
+  },
+  "readback": {
+    "format": "setl8-verifier-evidence-prefix-v1",
+    "integrity": "verified",
+    "deterministic_replay": "matched",
+    "through": "8",
+    "manifest_sha256": "0a022f4faeb0453e344bdd5e485d9d15f02d1c875c6febb4a8d19926f13a4535",
+    "evidence_class": "actual_public_acquisition",
+    "market_coverage": "unknown",
+    "account_verdict": "unavailable"
+  },
+  "acquisition_acceptance_gate": "open: provider TLS handshakes unavailable; no launch price payload was received"
+}

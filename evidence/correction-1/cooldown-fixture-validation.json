@@ -1,0 +1,32 @@
+{
+  "evidence_class": "fixture",
+  "network_requests_made": 0,
+  "simulated_calls": [
+    {
+      "provider": "gmx",
+      "route": "tokens",
+      "at_ns": "1793000000000000000"
+    },
+    {
+      "provider": "hyperliquid",
+      "route": "xyz_contexts",
+      "at_ns": "1793000000000000000"
+    }
+  ],
+  "export": {
+    "archive": "/Users/rovik/Documents/setl8-verif/evidence/correction-1/cooldown-fixture",
+    "anchor": "/Users/rovik/Documents/setl8-verif/evidence/correction-1/anchors/cooldown-fixture.sha256",
+    "manifest_sha256": "19bd4306338bba3156444e754e19dd6c1f1b7c9fac349785ccf782d5cd979a53",
+    "through": "18"
+  },
+  "readback": {
+    "format": "setl8-verifier-evidence-prefix-v1",
+    "integrity": "verified",
+    "deterministic_replay": "matched",
+    "through": "18",
+    "manifest_sha256": "19bd4306338bba3156444e754e19dd6c1f1b7c9fac349785ccf782d5cd979a53",
+    "evidence_class": "fixture",
+    "market_coverage": "unknown",
+    "account_verdict": "unavailable"
+  }
+}

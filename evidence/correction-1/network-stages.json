@@ -1,0 +1,50 @@
+[
+  {
+    "host": "arbitrum-api.gmxinfra.io",
+    "dns_seconds": 0.1194174580014078,
+    "addresses": [
+      "104.20.43.158",
+      "172.66.168.149"
+    ],
+    "tls_engine": "OpenSSL 3.6.4 25 Aug 2026",
+    "connections": [
+      {
+        "address": "104.20.43.158",
+        "tcp_seconds": 0.06032654200680554,
+        "error": "TimeoutError",
+        "detail": "_ssl.c:1064: The handshake operation timed out"
+      },
+      {
+        "address": "172.66.168.149",
+        "tcp_seconds": 0.04233616699639242,
+        "error": "TimeoutError",
+        "detail": "_ssl.c:1064: The handshake operation timed out"
+      }
+    ]
+  },
+  {
+    "host": "api.hyperliquid.xyz",
+    "dns_seconds": 0.057072791998507455,
+    "addresses": [
+      "108.159.91.35",
+      "108.159.91.40",
+      "108.159.91.95",
+      "108.159.91.12"
+    ],
+    "tls_engine": "OpenSSL 3.6.4 25 Aug 2026",
+    "connections": [
+      {
+        "address": "108.159.91.35",
+        "tcp_seconds": 0.047504417001619004,
+        "error": "TimeoutError",
+        "detail": "_ssl.c:1064: The handshake operation timed out"
+      },
+      {
+        "address": "108.159.91.40",
+        "tcp_seconds": 0.04914004199963529,
+        "error": "TimeoutError",
+        "detail": "_ssl.c:1064: The handshake operation timed out"
+      }
+    ]
+  }
+]

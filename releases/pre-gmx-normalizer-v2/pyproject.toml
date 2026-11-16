@@ -1,0 +1,9 @@
+[project]
+name = "setl8-verif"
+version = "0.1.0"
+description = "Independent recording and evidence foundation"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.ruff]
+line-length = 120

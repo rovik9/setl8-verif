@@ -1,0 +1,50 @@
+{
+  "format": "setl8-verifier-preservation-check-v1",
+  "protected_original_files_checked": 41,
+  "frozen_source_files_checked": 17,
+  "changed_implementation_sources": [
+    "tests/test_foundation.py",
+    "tools/check.py",
+    "verifier/__main__.py",
+    "verifier/config.py",
+    "verifier/service.py",
+    "verifier/store.py",
+    "verifier/transport.py"
+  ],
+  "original_source_snapshot": "/Users/rovik/Documents/setl8-verif/releases/milestone-1-original",
+  "original_source_snapshot_manifest_sha256": "d8241fb032bf3eff117a65c677f22338e52e1a2af12729444c7365a1e344d9c0",
+  "preservation_baseline_sha256": "7a15be762063abc79654373cf77e0410eb2f57b05348bfc33979813c25ab68ef",
+  "mismatches": [],
+  "original_archive_readbacks_with_matching_source": [
+    {
+      "format": "setl8-verifier-evidence-prefix-v1",
+      "integrity": "verified",
+      "deterministic_replay": "matched",
+      "through": "27",
+      "manifest_sha256": "a035d65dfea582edb8c2be1e876510e54f1fe01a0f88fb3d57daa3e12e6d4299",
+      "evidence_class": "actual_public_acquisition",
+      "market_coverage": "unknown",
+      "account_verdict": "unavailable"
+    },
+    {
+      "format": "setl8-verifier-evidence-prefix-v1",
+      "integrity": "verified",
+      "deterministic_replay": "matched",
+      "through": "42",
+      "manifest_sha256": "cd9a7dc3a1ce2d8ea7b8bcdf1de4011344d02504ad3d63af820ab6c2f3e8a2ca",
+      "evidence_class": "actual_public_acquisition",
+      "market_coverage": "unknown",
+      "account_verdict": "unavailable"
+    },
+    {
+      "format": "setl8-verifier-evidence-prefix-v1",
+      "integrity": "verified",
+      "deterministic_replay": "matched",
+      "through": "16",
+      "manifest_sha256": "608ae7aff48581db0a8e6661581a0d5f7bc03a7cc7b9782d4e37f6bd854c3a0b",
+      "evidence_class": "fixture",
+      "market_coverage": "unknown",
+      "account_verdict": "unavailable"
+    }
+  ]
+}

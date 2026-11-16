@@ -1,0 +1,38 @@
+test_archive_anchor_replay_fixed_prefix_and_no_overwrite (test_foundation.Foundation.test_archive_anchor_replay_fixed_prefix_and_no_overwrite) ... ok
+test_archive_rejects_body_corruption (test_foundation.Foundation.test_archive_rejects_body_corruption) ... ok
+test_archive_rejects_modified_normalization_even_with_new_internal_hashes (test_foundation.Foundation.test_archive_rejects_modified_normalization_even_with_new_internal_hashes) ... ok
+test_archive_rejects_truncated_or_reordered_fixed_prefix (test_foundation.Foundation.test_archive_rejects_truncated_or_reordered_fixed_prefix) ... ok
+test_archive_sequence_truncation_extra_files_and_symlink_rejected (test_foundation.Foundation.test_archive_sequence_truncation_extra_files_and_symlink_rejected) ... ok
+test_capture_body_quota_backpressure_and_second_writer (test_foundation.Foundation.test_capture_body_quota_backpressure_and_second_writer) ... ok
+test_configuration_identity_is_immutable (test_foundation.Foundation.test_configuration_identity_is_immutable) ... ok
+test_exact_decimal_and_i128_bounds (test_foundation.Foundation.test_exact_decimal_and_i128_bounds) ... ok
+test_export_requires_normalized_prefix_and_separate_anchor (test_foundation.Foundation.test_export_requires_normalized_prefix_and_separate_anchor) ... ok
+test_gmx_midpoint_floor_scaling_and_timestamp_semantics (test_foundation.Foundation.test_gmx_midpoint_floor_scaling_and_timestamp_semantics) ... ok
+test_gmx_rejects_seconds_or_missing_updatedAt (test_foundation.Foundation.test_gmx_rejects_seconds_or_missing_updatedAt) ... ok
+test_gmx_token_address_mismatch (test_foundation.Foundation.test_gmx_token_address_mismatch) ... ok
+test_malformed_raw_bytes_and_duplicate_keys_survive (test_foundation.Foundation.test_malformed_raw_bytes_and_duplicate_keys_survive) ... ok
+test_missing_provider_time_remains_null_and_new_receipt_not_duplicate (test_foundation.Foundation.test_missing_provider_time_remains_null_and_new_receipt_not_duplicate) ... ok
+test_no_hl_mark_mid_or_wrong_instrument_fallback (test_foundation.Foundation.test_no_hl_mark_mid_or_wrong_instrument_fallback) ... ok
+test_normalization_transaction_rolls_back_with_cursor (test_foundation.Foundation.test_normalization_transaction_rolls_back_with_cursor) ... ok
+test_raw_envelope_corruption_and_immutable_triggers (test_foundation.Foundation.test_raw_envelope_corruption_and_immutable_triggers) ... ok
+test_raw_idempotency_conflict_and_commit_before_ack (test_foundation.Foundation.test_raw_idempotency_conflict_and_commit_before_ack) ... ok
+test_raw_response_survives_process_crash_before_normalization (test_foundation.Foundation.test_raw_response_survives_process_crash_before_normalization) ... ok
+test_readonly_health_and_no_authority_configuration (test_foundation.Foundation.test_readonly_health_and_no_authority_configuration) ... ok
+test_retry_bounds_and_no_backend_prices (test_foundation.Foundation.test_retry_bounds_and_no_backend_prices) ... ok
+test_semantic_duplicates_conflicts_and_regressions (test_foundation.Foundation.test_semantic_duplicates_conflicts_and_regressions) ... ok
+test_subprocess_crash_after_commit_and_pending_recovery (test_foundation.Foundation.test_subprocess_crash_after_commit_and_pending_recovery) ... ok
+test_subprocess_uncommitted_write_rolls_back (test_foundation.Foundation.test_subprocess_uncommitted_write_rolls_back) ... ok
+test_writer_lock_busy_database_and_storage_reserve (test_foundation.Foundation.test_writer_lock_busy_database_and_storage_reserve) ... ok
+test_bounded_retries_single_inflight_and_clean_stop (test_foundation.Network.test_bounded_retries_single_inflight_and_clean_stop) ... ok
+test_fixture_transport_cannot_access_backend_or_claim_actual (test_foundation.Network.test_fixture_transport_cannot_access_backend_or_claim_actual) ... ok
+test_informational_headers_and_chunked_trailers_preserve_entity (test_foundation.Network.test_informational_headers_and_chunked_trailers_preserve_entity) ... ok
+test_network_body_limit_and_redirect_no_follow (test_foundation.Network.test_network_body_limit_and_redirect_no_follow) ... ok
+test_network_exact_limit_is_complete_and_unavailable_is_bounded (test_foundation.Network.test_network_exact_limit_is_complete_and_unavailable_is_bounded) ... ok
+test_network_timeout_preserves_partial_response (test_foundation.Network.test_network_timeout_preserves_partial_response) ... ok
+test_sigterm_interrupts_request_and_commits_stop (test_foundation.Network.test_sigterm_interrupts_request_and_commits_stop) ... ok
+test_throttle_retry_after_is_not_evaded (test_foundation.Network.test_throttle_retry_after_is_not_evaded) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 6.182s
+
+OK

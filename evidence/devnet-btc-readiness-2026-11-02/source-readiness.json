@@ -1,0 +1,87 @@
+{
+  "format": "setl8-verifier-btc-devnet-source-readiness-v1",
+  "reviewed_at_ns": "1793624059997615000",
+  "scope": "source-only design; acquisition GO pending",
+  "new_provider_or_rpc_requests": 0,
+  "new_test_runs": 0,
+  "implementation_config_changes": false,
+  "accepted_source_files_checked": 31,
+  "accepted_source_mismatches": [],
+  "protected_prior_files_checked": 272,
+  "protected_prior_mismatches": [],
+  "normalizer_id": "setl8-verifier-normalizer-v2:4b4ff3f8500176ecf4592bfdec97e75e64f8c6bfddc0a456ec52a10c22023b1f",
+  "schema_sha256": "de56011ddeefbe3ee440da46c36abe4a8e6c1797545b5a09cda2fb5b8daf376d",
+  "actual_archive_anchor": "819ddac2aaf38448384886edf0578d09cffe5ac7dad934085b74f8f04ea84b04",
+  "historical_BTC_sample": {
+    "currency": "USD",
+    "duplicate_of_capture_seq": null,
+    "feed_id": "c9970690cb8f84ccf28015018833aa73ca3566177b52a85ab6f18593e45f65c8",
+    "independent_equivalent_corroboration": "unavailable",
+    "instrument": "gmx:arbitrum:0x47904963fc8b2340414262125af798b9655e58cd",
+    "launch_source": "2",
+    "market_id": "0",
+    "metadata_ref": {
+      "body_sha256": "e7bae438c065e63cdda882bb8df7865543fbc8e6a3f0a071fbfab5080775ad90",
+      "capture_seq": "3",
+      "chain_sha256": "bfd8d7974446559c142630483e2bcd61eeff1f8728e09a01ff92c17b5ce0eedf"
+    },
+    "price_e18": "80484277930100447500000",
+    "price_meaning": "GMX unsigned min/max arithmetic midpoint",
+    "provider": "gmx",
+    "provider_time_ns": "1792959499232000000",
+    "recording_only": true,
+    "recv_ns": "1792959499771771000",
+    "source_ns": "1792959499232000000",
+    "symbol": "BTC",
+    "timestamp_basis": "provider_updatedAt_ms"
+  },
+  "historical_BTC_capture": {
+    "seq": "5",
+    "body_sha256": "9277e5c4b2e5d177ab5dec0327d36bfe7f2e269f56cb03b2381c14f1bed13f8d",
+    "headers_sha256": "9382d248028da393c787232bda06b38cc311a66a109365b33a1ba8b607e64137",
+    "chain_sha256": "e77b2d16b60b295a5a78edbe5e12d4944ef44bd72673fb7f040a965f4bc0796d",
+    "normalization_sha256": "115cb7ade0fa7628ced73bff2ebf7a0de20362278500f1f61d8ccc90146c7987"
+  },
+  "historical_BTC_record_sha256": "33e344a5eaead7256201bb7f17aff3013eac4fcae1f6e79b1eef84a5a8676a74",
+  "static_BTC_max_age_seconds": "15",
+  "public_p30_BTC_address": "8VeHbnGd9jShAcj6MuxAWj1jrKZDKAnTTjNyU2138YNg",
+  "public_descriptor_market_parameters_complete": false,
+  "reference_file_sha256": {
+    "/Users/rovik/Documents/setl8-lev-trading/handover/devnet-deployment.json": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd",
+    "/Users/rovik/Documents/setl8-lev-trading/config/launch.json": "a498c609e06a9980ef890f9e1cb1a0ad73c7974e8fe63f08bfe51e9cd15a3b1e",
+    "/Users/rovik/Documents/setl8-back/vendor/lev/config/launch.json": "a498c609e06a9980ef890f9e1cb1a0ad73c7974e8fe63f08bfe51e9cd15a3b1e",
+    "/Users/rovik/Documents/setl8-sdk/candidates/p30-devnet-dev5/compatibility/p30-descriptor.json": "077ff530b2e8b48e676622dd1d5b1369e9c99d5c3ddcd8e5e7edd315783bd6b6",
+    "/Users/rovik/Documents/setl8-back/crates/ingestion/src/delivery.rs": "1c4067d110c503aad2dfed3bbca7777f9bd59c67a0c6ba5a4406b3c2a6af567f",
+    "/Users/rovik/Documents/setl8-back/crates/evaluator-service/src/lib.rs": "6ca2992ef61c8683a8fab8a7155c0acbe0e513dff26bdf2d37f61976bf0bf508",
+    "/Users/rovik/Documents/setl8-back/vendor/lev/crates/evaluator/src/eval.rs": "a49b35cd356235265c8b01d94084e694c488841b29dfc524038118eec6315c3b",
+    "/Users/rovik/Documents/setl8-lev-trading/tools/devnet-rehearsal/src/launch.rs": "13b1a38403e445b01e72407796405783c0171d07765490c7c520ef5b07255c71",
+    "/Users/rovik/Documents/setl8-lev-trading/tools/devnet-rehearsal/src/live.rs": "6e3b2e105d749f55078edd5e4bbd2d27ff8ffcfa30c1a8fc778dc283efc43148"
+  },
+  "prior_actual_store_readonly_snapshots": [
+    {
+      "store": "verifier-local",
+      "through": "42",
+      "cooldown_table": "legacy_absent",
+      "responses": "15",
+      "403_429_count": "0",
+      "retry_after_header_count": "0"
+    },
+    {
+      "store": "verifier-correction-1",
+      "through": "16",
+      "cooldowns": []
+    },
+    {
+      "store": "verifier-normalizer-v2",
+      "through": "8",
+      "cooldowns": []
+    }
+  ],
+  "future_paths_created": {
+    "config/devnet-btc-on-demand-v1.json": false,
+    "data/devnet-btc-on-demand-v1": false,
+    "evidence/devnet-btc-on-demand-v1": false
+  },
+  "report": "docs/devnet-btc-readiness-2026-11-02.md",
+  "report_sha256": "0303be0b0475ef8b1eebf1cc7ebc4c5288f61c78df1dffeb80d0f084c483cfc8"
+}

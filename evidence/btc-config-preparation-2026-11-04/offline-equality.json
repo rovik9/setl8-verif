@@ -1,0 +1,19 @@
+{
+  "format": "setl8-btc-raw-configuration-proof-v1",
+  "raw_path": "/Users/rovik/Documents/setl8-verif/config/devnet-btc-on-demand-v1.json",
+  "raw_file_sha256": "b4e4f0a97bd20b82b9791f93503a97dc367bf4ed68090f050b64c7ef91f6c2d7",
+  "expanded_config_identity_sha256": "55a77e94cf1219544b12a70c588aa4d847421e146fe59058496d2163f3841030",
+  "full_expanded_canonical_sha256": "682f532de0553bacbdfe17bca3be0bf1d06eb793125a4346605e3c0fe86461de",
+  "raw_matches_reviewed_proposal": true,
+  "loaded_equals_runner_generated_configuration": true,
+  "derived_fields_present_only_after_loading": [
+    "catalog",
+    "normalizer_id"
+  ],
+  "normalizer_id": "setl8-verifier-normalizer-v2:4b4ff3f8500176ecf4592bfdec97e75e64f8c6bfddc0a456ec52a10c22023b1f",
+  "accepted_guard_files_matched": 35,
+  "operational_store_exists": false,
+  "operational_control_exists": false,
+  "actual_acquisition_calls": 0,
+  "arming_performed": false
+}

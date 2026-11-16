@@ -1,0 +1,13 @@
+{
+  "format": "setl8-verifier-config-v2",
+  "data_dir": "/Users/rovik/Documents/setl8-verif/data/verifier-correction-1",
+  "host_failure_domain": "local-laptop-unverified",
+  "network_provider": "direct-route-tls-unavailable-unverified",
+  "network_route": "direct",
+  "curl_executable": "/usr/bin/curl",
+  "providers": ["gmx", "hyperliquid"],
+  "request_timeout_ms": 20000,
+  "connect_timeout_ms": 15000,
+  "max_attempts": 1,
+  "interval_ms": 5000
+}

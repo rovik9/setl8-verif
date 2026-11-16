@@ -1,0 +1,207 @@
+{
+  "responses": [
+    {
+      "seq": "11",
+      "provider": "gmx",
+      "route": "tokens",
+      "status": 200,
+      "error": null,
+      "body_bytes": 13122,
+      "elapsed_ms": "2215",
+      "normalization_issues": [
+        {
+          "code": "malformed_response",
+          "detail": "token metadata must be an array",
+          "market_id": null
+        }
+      ],
+      "sample_count": 0
+    },
+    {
+      "seq": "13",
+      "provider": "gmx",
+      "route": "tickers",
+      "status": 200,
+      "error": null,
+      "body_bytes": 22383,
+      "elapsed_ms": "800",
+      "normalization_issues": [
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "0"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "1"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "2"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "3"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "4"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "5"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "6"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "7"
+        },
+        {
+          "code": "market_parse_failure",
+          "detail": "no prior usable token metadata",
+          "market_id": "8"
+        }
+      ],
+      "sample_count": 0
+    },
+    {
+      "seq": "15",
+      "provider": "hyperliquid",
+      "route": "xyz_contexts",
+      "status": 200,
+      "error": null,
+      "body_bytes": 60976,
+      "elapsed_ms": "825",
+      "normalization_issues": [
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "9"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "10"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "11"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "12"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "13"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "14"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "15"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "16"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "17"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "18"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "19"
+        },
+        {
+          "code": "missing_provider_timestamp",
+          "detail": "receive time does not establish freshness",
+          "market_id": "20"
+        }
+      ],
+      "sample_count": 12
+    }
+  ],
+  "normalized_prices_in_new_run": 12,
+  "distinct_launch_market_ids": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "health": {
+    "format": "setl8-verifier-health-v1",
+    "storage_readable": true,
+    "raw_through": "16",
+    "normalized_through": "16",
+    "backlog": "0",
+    "recent_results_inspected": "16",
+    "diagnostics_truncated": false,
+    "recent_sample_count": "12",
+    "recent_issues": {
+      "session_end": 2,
+      "missing_provider_timestamp": 12,
+      "request_started": 6,
+      "market_parse_failure": 9,
+      "malformed_response": 1,
+      "session_start": 2,
+      "acquisition_gap": 3
+    },
+    "runs": [
+      {
+        "run_id": "2478e9d4924244e387a3fdd8feb227af",
+        "state": "stopped",
+        "started_ns": "1792958531138546000",
+        "stopped_ns": "1792958534991525000",
+        "detail": "bounded completion"
+      },
+      {
+        "run_id": "b4645026a6644d1c954740d7c47c44eb",
+        "state": "stopped",
+        "started_ns": "1792957034086238000",
+        "stopped_ns": "1792957079155399000",
+        "detail": "bounded completion"
+      }
+    ],
+    "provider_cooldowns": [],
+    "run_state_is_last_durable_observation": true,
+    "market_coverage": "unknown",
+    "independent_equivalent_corroboration": "unavailable",
+    "production_host_independence": "unverified",
+    "trading_ready": false,
+    "account_verdict": "unavailable"
+  }
+}

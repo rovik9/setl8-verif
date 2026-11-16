@@ -1,0 +1,32 @@
+{
+  "format": "setl8-verifier-health-v1",
+  "storage_readable": true,
+  "raw_through": "8",
+  "normalized_through": "8",
+  "backlog": "0",
+  "recent_results_inspected": "8",
+  "diagnostics_truncated": false,
+  "recent_sample_count": "0",
+  "recent_issues": {
+    "session_end": 1,
+    "acquisition_gap": 3,
+    "request_started": 3,
+    "session_start": 1
+  },
+  "runs": [
+    {
+      "run_id": "b4645026a6644d1c954740d7c47c44eb",
+      "state": "stopped",
+      "started_ns": "1792957034086238000",
+      "stopped_ns": "1792957079155399000",
+      "detail": "bounded completion"
+    }
+  ],
+  "provider_cooldowns": [],
+  "run_state_is_last_durable_observation": true,
+  "market_coverage": "unknown",
+  "independent_equivalent_corroboration": "unavailable",
+  "production_host_independence": "unverified",
+  "trading_ready": false,
+  "account_verdict": "unavailable"
+}

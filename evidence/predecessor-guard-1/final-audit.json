@@ -1,0 +1,59 @@
+{
+  "format": "setl8-predecessor-guard-final-audit-v1",
+  "accepted_source_files": 31,
+  "protected_prior_files": 272,
+  "preservation_mismatches": [],
+  "new_frozen_source_files": 35,
+  "new_source_mismatches": [],
+  "source_manifest_sha256": "50cd34c60350b1b2ddc89cc2ba524c12b5ea136e2a84b960ac64d6ff30c15c5b",
+  "frozen_source_fixture_readbacks": [
+    {
+      "fixture": "open",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "6",
+        "manifest_sha256": "87c468de29396dfd2a1045b405815de47f4da2bf7c8cb74ca04f615d919424e3",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "fixture": "close",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "12",
+        "manifest_sha256": "501f27ca8d8ff382ec84555bae431ab57b16dc26f6349d061273206087d0b13f",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    },
+    {
+      "fixture": "blocked",
+      "readback": {
+        "format": "setl8-verifier-evidence-prefix-v1",
+        "integrity": "verified",
+        "deterministic_replay": "matched",
+        "through": "2",
+        "manifest_sha256": "f22dfeda4cfc32ddd53e15c6e8aa95a5a8ab1245ad6b53d1d8a2f22825ed2933",
+        "evidence_class": "fixture",
+        "market_coverage": "unknown",
+        "account_verdict": "unavailable"
+      }
+    }
+  ],
+  "actual_provider_or_RPC_calls": 0,
+  "operational_paths_exist": {
+    "config/devnet-btc-on-demand-v1.json": false,
+    "data/devnet-btc-on-demand-v1": false,
+    "data/btc-go-control-v1": false
+  },
+  "fixture_scratch_entries": 0,
+  "historical_checks_reused": true,
+  "graphify": "AST-only; 877 nodes,1498 edges,71 communities; zero semantic API tokens"
+}

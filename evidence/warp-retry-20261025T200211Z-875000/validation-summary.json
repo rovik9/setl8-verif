@@ -1,0 +1,30 @@
+{
+  "completed_at_utc": "2026-10-25T20:03:46.316135+00:00",
+  "user_reported_network_change": "Cloudflare WARP enabled after college Wi-Fi blocking suspicion",
+  "successful_http_responses": 3,
+  "normalized_prices": 12,
+  "hyperliquid_market_count": 12,
+  "gmx_price_count": 0,
+  "gmx_parser_blocker": "Retained tokens response is an object with tokens array; existing normalizer requires a top-level array. No price-semantic or source-code change made.",
+  "recorder_state": "stopped",
+  "raw_through": "16",
+  "normalized_through": "16",
+  "manifest_sha256": "505c1b6fbed44c11749ee914c5043fc7c09b47fcf96404ba761baadeaf31fb48",
+  "deterministic_readback": {
+    "format": "setl8-verifier-evidence-prefix-v1",
+    "integrity": "verified",
+    "deterministic_replay": "matched",
+    "through": "16",
+    "manifest_sha256": "505c1b6fbed44c11749ee914c5043fc7c09b47fcf96404ba761baadeaf31fb48",
+    "evidence_class": "actual_public_acquisition",
+    "market_coverage": "unknown",
+    "account_verdict": "unavailable"
+  },
+  "protected_original_files_checked": 41,
+  "protected_original_files_changed": [],
+  "implementation_files_checked": 16,
+  "implementation_files_changed": [],
+  "full_launch_acquisition_gate": "open pending GMX metadata parser correction and successful normalization",
+  "equivalent_independent_corroboration": "unavailable",
+  "production_hosting": "unverified"
+}

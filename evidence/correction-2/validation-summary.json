@@ -1,0 +1,65 @@
+{
+  "format": "setl8-verifier-gmx-normalizer-v2-summary-v1",
+  "normalizer_id": "setl8-verifier-normalizer-v2:4b4ff3f8500176ecf4592bfdec97e75e64f8c6bfddc0a456ec52a10c22023b1f",
+  "tests_run": 60,
+  "failures": 0,
+  "errors": 0,
+  "actual_http_200_responses": 3,
+  "actual_price_counts": {
+    "gmx": 9,
+    "hyperliquid": 12
+  },
+  "actual_market_ids": {
+    "gmx": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "hyperliquid": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ]
+  },
+  "launch_acquisition_target_observed": true,
+  "raw_through": "8",
+  "normalized_through": "8",
+  "run_state": "stopped",
+  "manifest_sha256": "819ddac2aaf38448384886edf0578d09cffe5ac7dad934085b74f8f04ea84b04",
+  "readback": {
+    "format": "setl8-verifier-evidence-prefix-v1",
+    "integrity": "verified",
+    "deterministic_replay": "matched",
+    "through": "8",
+    "manifest_sha256": "819ddac2aaf38448384886edf0578d09cffe5ac7dad934085b74f8f04ea84b04",
+    "evidence_class": "actual_public_acquisition",
+    "market_coverage": "unknown",
+    "account_verdict": "unavailable"
+  },
+  "protected_prior_files_unchanged": 112,
+  "prior_prefixes_verified_with_v1": 6,
+  "source_snapshot": {
+    "path": "/Users/rovik/Documents/setl8-verif/releases/normalizer-v2",
+    "source_files": 30,
+    "manifest_sha256": "85e28e48c3cf499f96ede1e9419bd2452803ca0e3bee34d061485ea4b31db3e5"
+  },
+  "active_temporary_recorders": [],
+  "network_change": "user-reported Cloudflare WARP; no separate-host or provider-independence attestation",
+  "equivalent_independent_corroboration": "unavailable",
+  "separate_production_hosting": "unverified"
+}
